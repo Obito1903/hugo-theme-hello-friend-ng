@@ -23,6 +23,11 @@
       font-size: 2rem;
     }
 
+    @media print {
+      font-size: 2rem;
+      margin-bottom: 0em;
+    }
+
     a {
       text-decoration: none;
     }
@@ -41,6 +46,9 @@
 
   &-content {
     margin-top: 30px;
+    @media print {
+      margin-top: 0;
+    }
   }
 
   &-cover {
@@ -102,6 +110,10 @@
       width: 1em;
       height: 1em;
     }
+
+    @media print {
+      display: none;
+    }
   }
 
   &-audio {
@@ -118,6 +130,21 @@
   .flag {
     border-radius: 50%;
     margin: 0 5px;
+  }
+
+  @media print {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 32px 40px ;
+    max-width: unset;
+  }
+}
+
+p {
+  @media print {
+    font-size: smaller;
+    margin: 0 0 0.2em;
   }
 }
 

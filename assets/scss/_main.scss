@@ -73,8 +73,12 @@ h1 {
 }
 
 h2 {
-  font-size: 1.625rem;
+  font-size: 1.5rem;
   margin-top: 2.5em;
+  @media print {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+  }
 }
 
 h3 {
@@ -102,6 +106,8 @@ h4 {
     font-size: 1.125rem;
   }
 }
+
+
 
 a {
   color: inherit;
@@ -327,6 +333,9 @@ ol ol {
 }
 
 .container {
+  @media print {
+    
+  }
   flex: 1 auto;
   display: flex;
   flex-direction: column;
