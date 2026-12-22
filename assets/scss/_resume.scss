@@ -1,0 +1,80 @@
+.resume-meta {
+    font-size: x-small;
+    flex: auto;
+    flex-direction: row;
+}
+
+@media print {
+  // Consistent margins on every printed page, including page 2+ where a
+  // section continues at the top.
+//   @page {
+//     margin: 1.4cm 1.2cm;
+//   }
+
+  .resume-page {
+    .post {
+      padding: 24px 18px;
+    }
+
+    .post-title {
+      font-size: 1.7rem;
+      margin-bottom: 0.15em;
+    }
+
+    .resume-meta {
+      font-size: 0.62rem;
+      line-height: 1.35;
+
+      p {
+        margin: 0;
+      }
+    }
+
+    .post-content {
+      h2 {
+        font-size: 1.05rem;
+        margin-top: 0.9em;
+        margin-bottom: 0.25em;
+        padding-bottom: 2px;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+
+        // Keep a section heading with the content that follows it
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      h3 {
+        font-size: 0.92rem;
+        margin-top: 0.55em;
+        margin-bottom: 0.1em;
+
+        // Keep a job/entry title with its details
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+
+      p {
+        font-size: 0.78rem;
+        line-height: 1.35;
+      }
+
+      ul,
+      ol {
+        margin-left: 18px;
+
+        // Avoid orphaning a heading right before a list onto the previous page
+        break-before: avoid;
+        page-break-before: avoid;
+      }
+
+      li {
+        font-size: 0.78rem;
+        line-height: 1.35;
+
+        // Don't split a single bullet across two pages
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+  }
+}

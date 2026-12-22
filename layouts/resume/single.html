@@ -15,6 +15,18 @@
     <article>
         <h2 class="post-title"><a href="{{ .Permalink }}">{{ .Params.author.name }}</a></h2>
 
+
+        <div class="resume-meta">
+          {{ with .Params.author }}
+            <p>Location: {{ .location }}</p>
+            <p>Email: {{ .email }}</p>
+            <p>Phone: {{ .phone }}</p>
+            <p>LinkedIn: <a href="{{ .linkedin }}">{{ .linkedin }}</a></p>
+            {{ if .github }}<p>GitHub: <a href="{{ .github }}">{{ .github }}</a></p>{{ end }}
+            {{ if .website }}<p>Website: <a href="{{ .website }}">{{ .website }}</a></p>{{ end }}
+          {{ end }}
+        </div>
+
         <div class="post-content">
             {{ .Content }}
         </div>
